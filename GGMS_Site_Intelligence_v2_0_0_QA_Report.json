@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "built": "2026-12-03",
+  "base": "1.5.7",
+  "skill_zip": "GGMS_Site_Intelligence_v2_0_0_Claude_One_Upload_Skill.zip",
+  "skill_zip_sha256": "480d13abb0d09c44d9bd31beaae6392fc59e376d0b3103a844682c9e9a85c1fd",
+  "files": 123,
+  "skill_md_words": 1876,
+  "zip_integrity": "ok",
+  "specialties": 20,
+  "template_reference_files": 46,
+  "prompt_ids": 500,
+  "prompt_ids_unique": true,
+  "word_catalog_prompt_headings": 500,
+  "client_profile_json": "valid",
+  "internal_files_moved_out_of_skill": [
+    "internal-kit/COMMERCIAL-DECISIONS.md",
+    "internal-kit/GA-RELEASE-ADDENDUM.md",
+    "internal-kit/PLATFORM-COMPATIBILITY.md",
+    "internal-kit/qa/ACCEPTANCE-TESTS.md",
+    "internal-kit/setup/GGMS-INPUTS-REQUIRED.md",
+    "internal-kit/setup/activation-and-notifications.md",
+    "internal-kit/shared/optional-workflows.md"
+  ],
+  "internal_files_in_skill_zip": [],
+  "referenced_files_exist": true,
+  "acceptance_tests_added": 295,
+  "owner_evals": 66,
+  "live_install_tested": false,
+  "acceptance_tests_executed": "Blind dry runs only (tests 24 to 28, Skill files alone, separate graders); test 28: 350 of 361 passed, 11 partial, 0 fail",
+  "notes": "Package checks plus blind dry runs; not installed or run live in Claude or ChatGPT. Template facts verified on the GGMS template reference build and GGMS test CRM, 2026-11-18 to 2026-12-03."
+}
